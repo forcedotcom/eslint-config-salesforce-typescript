@@ -1,3 +1,12 @@
+## [7.0.12](https://github.com/forcedotcom/eslint-config-salesforce-typescript/compare/7.0.11...7.0.12) (2026-12-05)
+
+
+### Bug Fixes
+
+* **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([d86bce5](https://github.com/forcedotcom/eslint-config-salesforce-typescript/commit/d86bce5c858e58deca1e1b056fabc279d4d3420d))
+
+
+
 ## [7.0.11](https://github.com/forcedotcom/eslint-config-salesforce-typescript/compare/7.0.10...7.0.11) (2026-12-05)
 
 

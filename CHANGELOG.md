@@ -1,3 +1,12 @@
+## [7.0.11](https://github.com/forcedotcom/eslint-config-salesforce-typescript/compare/7.0.10...7.0.11) (2026-12-05)
+
+
+### Bug Fixes
+
+* **deps:** bump minimatch from 11.0.9 to 11.0.10 ([9903842](https://github.com/forcedotcom/eslint-config-salesforce-typescript/commit/9903842dbadffed4a54347848ec5810655f3930f))
+
+
+
 ## [7.0.10](https://github.com/forcedotcom/eslint-config-salesforce-typescript/compare/7.0.9...7.0.10) (2026-11-28)
 
 

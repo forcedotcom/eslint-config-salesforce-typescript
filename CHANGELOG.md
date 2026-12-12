@@ -1,3 +1,12 @@
+## [7.0.15](https://github.com/forcedotcom/eslint-config-salesforce-typescript/compare/7.0.14...7.0.15) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** bump eslint-config-prettier from 10.1.9 to 10.2.0 ([05c91b0](https://github.com/forcedotcom/eslint-config-salesforce-typescript/commit/05c91b0baa92b9247e844d4428fe888950dd7b94))
+
+
+
 ## [7.0.14](https://github.com/forcedotcom/eslint-config-salesforce-typescript/compare/7.0.13...7.0.14) (2026-12-12)
 
 

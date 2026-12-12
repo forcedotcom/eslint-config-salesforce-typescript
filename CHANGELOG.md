@@ -1,3 +1,12 @@
+## [7.0.14](https://github.com/forcedotcom/eslint-config-salesforce-typescript/compare/7.0.13...7.0.14) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** bump typescript-eslint from 8.74.0 to 8.75.0 ([4bf0ad9](https://github.com/forcedotcom/eslint-config-salesforce-typescript/commit/4bf0ad9f94ddf39684ceee9dc42102d60d99769e))
+
+
+
 ## [7.0.13](https://github.com/forcedotcom/eslint-config-salesforce-typescript/compare/7.0.12...7.0.13) (2026-12-06)
 
 

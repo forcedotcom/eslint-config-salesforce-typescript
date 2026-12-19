@@ -1,3 +1,12 @@
+## [7.0.18](https://github.com/forcedotcom/eslint-config-salesforce-typescript/compare/7.0.17...7.0.18) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** bump semver from 7.8.5 to 7.8.6 ([616a7ad](https://github.com/forcedotcom/eslint-config-salesforce-typescript/commit/616a7ad92c44c720bbfa90cf2c56260dd1982244))
+
+
+
 ## [7.0.17](https://github.com/forcedotcom/eslint-config-salesforce-typescript/compare/7.0.16...7.0.17) (2026-12-19)
 
 

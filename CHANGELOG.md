@@ -1,3 +1,12 @@
+## [7.0.17](https://github.com/forcedotcom/eslint-config-salesforce-typescript/compare/7.0.16...7.0.17) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** bump eslint-plugin-import-x from 4.19.0 to 4.20.2 ([715062d](https://github.com/forcedotcom/eslint-config-salesforce-typescript/commit/715062d3997834de64eced46545f8d84996d9a9f))
+
+
+
 ## [7.0.16](https://github.com/forcedotcom/eslint-config-salesforce-typescript/compare/7.0.15...7.0.16) (2026-12-12)
 
 
